@@ -69,35 +69,35 @@ const Navbar = () => {
 
       <nav className='hidden lg:flex items-center justify-center flex-wrap gap-6'>
 
-        <motion.a href="https://www.linkedin.com/in/amr-abdelhady-a35216184/" target="_blank" className='w-6' aria-label="Read more about Seminole tax hike"
+        <motion.a href="https://www.linkedin.com/in/amr-abdelhady-a35216184/" target="_blank" className='w-6' aria-label="LinkedIn"
           whileHover={{ y: -4 }}
           whileTap={{ scale: 0.9 }}
         >
           <LinkedInIcon />
         </motion.a>
 
-        <motion.a href="https://github.com/AmrAbdelhady1" target="_blank" className='w-6' aria-label="Read more about Seminole tax hike"
+        <motion.a href="https://github.com/AmrAbdelhady1" target="_blank" className='w-6' aria-label="GitHub"
           whileHover={{ y: -4 }}
           whileTap={{ scale: 0.9 }}
         >
           <GithubIcon />
         </motion.a>
 
-        <motion.a href="https://twitter.com/amrabdelhady2" target="_blank" className='w-6' aria-label="Read more about Seminole tax hike"
+        <motion.a href="https://twitter.com/amrabdelhady2" target="_blank" className='w-6' aria-label="Twitter"
           whileHover={{ y: -4 }}
           whileTap={{ scale: 0.9 }}
         >
           <TwitterIcon />
         </motion.a>
 
-        {/* <motion.a href="https://www.pinterest.com/aabdelhady0604/" target="_blank" className='w-6' aria-label="Read more about Seminole tax hike"
+        {/* <motion.a href="https://www.pinterest.com/aabdelhady0604/" target="_blank" className='w-6' aria-label="Pinterest"
           whileHover={{ y: -4 }}
           whileTap={{ scale: 0.9 }}
         >
           <PinterestIcon />
         </motion.a> */}
 
-        {/* <motion.a href="/" target="_blank" className='w-6' aria-label="Read more about Seminole tax hike"
+        {/* <motion.a href="/" target="_blank" className='w-6' aria-label="Dribbble"
           whileHover={{ y: -4 }}
           whileTap={{ scale: 0.9 }}
         >
@@ -133,35 +133,35 @@ const Navbar = () => {
 
           <nav className='flex items-center justify-center flex-wrap gap-3 mt-5'>
 
-            <motion.a href="https://www.linkedin.com/in/amr-abdelhady-a35216184/" target="_blank" className='w-6' aria-label="Read more about Seminole tax hike"
+            <motion.a href="https://www.linkedin.com/in/amr-abdelhady-a35216184/" target="_blank" className='w-6' aria-label="LinkedIn"
               whileHover={{ y: -4 }}
               whileTap={{ scale: 0.9 }}
             >
               <LinkedInIcon />
             </motion.a>
 
-            <motion.a href="https://github.com/AmrAbdelhady1" target="_blank" className='w-6 bg-light rounded-full dark:bg-dark' aria-label="Read more about Seminole tax hike"
+            <motion.a href="https://github.com/AmrAbdelhady1" target="_blank" className='w-6 bg-light rounded-full dark:bg-dark' aria-label="GitHub"
               whileHover={{ y: -4 }}
               whileTap={{ scale: 0.9 }}
             >
               <GithubIcon />
             </motion.a>
 
-            <motion.a href="https://twitter.com/amrabdelhady2" target="_blank" className='w-6' aria-label="Read more about Seminole tax hike"
+            <motion.a href="https://twitter.com/amrabdelhady2" target="_blank" className='w-6' aria-label="Twitter"
               whileHover={{ y: -4 }}
               whileTap={{ scale: 0.9 }}
             >
               <TwitterIcon />
             </motion.a>
 
-            <motion.a href="https://www.pinterest.com/aabdelhady0604/" target="_blank" className='w-6 bg-light rounded-full' aria-label="Read more about Seminole tax hike"
+            <motion.a href="https://www.pinterest.com/aabdelhady0604/" target="_blank" className='w-6 bg-light rounded-full' aria-label="Pinterest"
               whileHover={{ y: -4 }}
               whileTap={{ scale: 0.9 }}
             >
               <PinterestIcon />
             </motion.a>
 
-            <motion.a href="/" target="_blank" className='w-6' aria-label="Read more about Seminole tax hike"
+            <motion.a href="/" target="_blank" className='w-6' aria-label="Dribbble"
               whileHover={{ y: -4 }}
               whileTap={{ scale: 0.9 }}
             >
