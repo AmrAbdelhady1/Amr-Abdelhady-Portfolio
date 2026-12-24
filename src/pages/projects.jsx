@@ -22,6 +22,7 @@ import laioutr from "../../public/images/projects/laioutr.png";
 import eloquent from "../../public/images/projects/eloquent.png";
 import portfolio from "../../public/images/projects/portfolio.png";
 import maalpedia from "../../public/images/projects/maalpedia.png";
+import biriyaniwala from "../../public/images/projects/biriyaniwala.png";
 import portfolioLight from "../../public/images/projects/portfolioLight.png";
 
 const FramerImage = motion(Image);
@@ -184,6 +185,16 @@ const Projects = () => {
               img={maalpedia}
               link="https://maalpedia.com/"
               github="#"
+              mode={mode}
+            />
+          </div>
+          <div className="lg:col-span-6">
+            <Project
+              type="Mr. Biriyaniwala"
+              title="NextJS Restaurant Website"
+              img={biriyaniwala}
+              link="https://lift-the-lid-five.vercel.app/"
+              github="https://github.com/AmrAbdelhady1/lift-the-lid"
               mode={mode}
             />
           </div>
